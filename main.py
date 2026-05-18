@@ -1,9 +1,10 @@
-from langchain_ollama.llms import OllamaLLM
+#Packages
 from langchain_core.prompts import ChatPromptTemplate
 from vector import retriever
+from langchain_google_genai import ChatGoogleGenerativeAI
 import os
 from dotenv import load_dotenv
-from langchain_google_genai import ChatGoogleGenerativeAI
+
 
 # Load variables from .env file
 load_dotenv()
