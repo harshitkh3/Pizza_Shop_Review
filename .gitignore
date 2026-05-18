@@ -1,3 +1,4 @@
 .env
 _pycache_
 chrome_langchain_db
+__pycache__\vector.cpython-313.pyc
