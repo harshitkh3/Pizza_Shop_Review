@@ -175,4 +175,4 @@ This project is open-source and available under the MIT License.
 
 ## Author
 
-Built with ❤️ using LangChain and Gemini.
+Built with ❤️ using LangChain and Gemini 
